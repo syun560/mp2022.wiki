@@ -1,7 +1,6 @@
 # mp2022
 
-GitHub: https://github.com/syun560/mp2022/blob/main/components/tab/type.ts
-Demo: 
+GitHub: https://github.com/syun560/mp2022/
 
 ## Aim.
 - 耳コピ
